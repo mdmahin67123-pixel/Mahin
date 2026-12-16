@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AccountSnap</string>
+    <string name="nav_dashboard_title">Client Vault</string>
+    <string name="action_new_client">New Client</string>
+    <string name="action_save">Save Record</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share Summary</string>
+    <string name="action_scan_photo">Scan Photo for Details</string>
+    <string name="action_upload_photo">Upload Photo</string>
+    <string name="action_take_photo">Take Photo</string>
+    <string name="search_hint">Search name, NID, mobile, type…</string>
+    <string name="ai_placeholder_notice">Sample AI extraction shown. Live AI photo scanning requires enabling Firebase AI Logic — review or edit any field below.</string>
+    <string name="empty_state_title">No Client Records Yet</string>
+    <string name="empty_state_subtitle">Upload a client\'s NID, passport, or form photo to store all photos and account-opening details together.</string>
+    <string name="camera_permission_denied">Camera permission is needed to capture document photos. You can still upload photos from your gallery.</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+</resources>
